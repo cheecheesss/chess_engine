@@ -1,6 +1,7 @@
 #include "movegen/MoveGenerator.hpp"
 
-MoveList MoveGenerator::generateLegalMovesForSide(
+/// @brief генерирует легальные ходы для стороны
+MoveList MoveGenerator::legalMovesGen(
     const Position& position,
     Color sideToMove
 ) const {
