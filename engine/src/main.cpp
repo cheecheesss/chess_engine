@@ -73,7 +73,7 @@ int main() {
     printPosition(position, sideToMove);
 
     while (true) {
-        MoveList moves =  moveGenerator.generateLegalMovesForSide(position, sideToMove);
+        MoveList moves =  moveGenerator.legalMovesGen(position, sideToMove);
 
         // ============== ПРОВЕРКА ОКОНЧАНИЯ ==============
         if (moves.empty()) {

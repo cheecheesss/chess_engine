@@ -8,6 +8,19 @@ private:
     /// @brief проверка находится ли координата клетки по x и y в доске
     bool isInsideBoard(int x, int y) const;
 
+    /// @brief информация для вовзращения хода
+    struct UndoInfo {
+        Move move;
+        Piece movedPiece;
+        
+        Piece capturedPiece;
+        int capturedSquare{-1};
+        int previousEnPassantTarget{-1};
+        
+        CastlingRights previousCastlingRights;
+        int rookFrom{-1};
+    };
+
 
     // ============= ГЕНЕРАЦИЯ =============
     /// @brief генерирует ходы для коня и короля
@@ -56,21 +69,9 @@ private:
         MoveList& pseudoMoves
     ) const;
         
+    
 public:
     // ============== ХОД =============
-    /// @brief информация для вовзращения хода
-    struct UndoInfo {
-        Move move;
-        Piece movedPiece;
-        
-        Piece capturedPiece;
-        int capturedSquare{-1};
-        int previousEnPassantTarget{-1};
-        
-        CastlingRights previousCastlingRights;
-        int rookFrom{-1};
-    };
-
     /// @brief сделать ход
     /// @return информацию для того что бы ход вернуть
     UndoInfo makeMove(Position& position, const Move& move) const; 
@@ -78,7 +79,7 @@ public:
     /// @brief вернуть ход
     void undoMove(Position& position, const UndoInfo& undoInfo) const;
     
-    // МБ ЛИШНЕЕ
+    // применение хода из gui
     /// @brief применяет ход из уже полученного списка 
     bool applyLegalMove(
         Position& Position,
@@ -104,7 +105,7 @@ public:
 
     // ============= ГЕНЕРАЦИЯ =============
     /// @brief генерирует полностью легальные ходы для стороны
-    MoveList generateLegalMovesForSide(
+    MoveList legalMovesGen(
         const Position& position,
         Color sideToMove
     ) const;

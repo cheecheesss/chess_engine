@@ -7,17 +7,19 @@
 
 class Search {
 private: 
+    static constexpr int MATE_SCORE = 100'000;
+    static constexpr int INF = 1'000'000;
     Evaluator evaluator;
     MoveGenerator moveGenerator;
 
-    int Search::negamax(
+    int negamax(
         Position& position,
-        Color sideToMove, // костыль
+        Color sideToMove, 
         int depth,
         int alpha,
         int beta
     );
 
 public:
-    Move findBestMove(Position& position, int depth) const; 
+    Move findBestMove(Position& position, int depth); 
 };
