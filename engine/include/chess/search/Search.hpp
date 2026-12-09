@@ -21,5 +21,10 @@ private:
     );
 
 public:
-    Move findBestMove(Position& position, int depth); 
+    bool findBestMove(
+        Position& position, 
+        Color sideToMove,
+        int depth,
+        Move& bestMove
+    ); 
 };
