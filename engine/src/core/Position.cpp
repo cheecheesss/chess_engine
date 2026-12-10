@@ -1,4 +1,4 @@
-#include "Position.hpp"
+#include "chess/core/Position.hpp"
 
 int Position::enPassantTarget() const {
     return enPassantTarget_;

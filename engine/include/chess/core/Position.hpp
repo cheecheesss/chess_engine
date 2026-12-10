@@ -2,7 +2,7 @@
 
 #include <array>
 #include <stdexcept>
-#include "Types.hpp"
+#include "chess/core/Types.hpp"
 
 struct CastlingRights {
     bool whiteKingSide{false};

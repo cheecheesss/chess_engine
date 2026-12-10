@@ -1,4 +1,4 @@
-#include "movegen/MoveGenerator.hpp"
+#include "chess/movegen/MoveGenerator.hpp"
 
 bool MoveGenerator::canCastle(
     const Position& position,

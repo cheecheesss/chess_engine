@@ -1,9 +1,9 @@
 #pragma once
 
-#include "Position.hpp"
-#include "Move.hpp"
-#include "Evaluator.hpp"
-#include "MoveGenerator.hpp"
+#include "chess/core/Position.hpp"
+#include "chess/core/Move.hpp"
+#include "chess/search/Evaluator.hpp"
+#include "chess/movegen/MoveGenerator.hpp"
 
 class Search {
 private: 

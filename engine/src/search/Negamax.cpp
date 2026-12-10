@@ -1,4 +1,4 @@
-#include "Search.hpp"
+#include "chess/search/Search.hpp" 
 
 int Search::negamax(
     Position& position,

@@ -1,6 +1,6 @@
-#include "movegen/MoveGenerator.hpp"
+#include "chess/movegen/MoveGenerator.hpp"
 
-bool MoveGenerator::isSquareAttacked( // надо жестко оптимизировать
+bool MoveGenerator::isSquareAttacked( 
     const Position& position,
     int square,
     Color attacker

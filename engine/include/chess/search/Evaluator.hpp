@@ -1,6 +1,6 @@
 #pragma once
 
-#include "Position.hpp"
+#include "chess/core/Position.hpp"
 
 class Evaluator {
 public: 

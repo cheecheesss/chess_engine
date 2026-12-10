@@ -1,8 +1,8 @@
 #include <iostream>
 #include <limits>
 #include <string>
-#include "core/Position.hpp"
-#include "movegen/MoveGenerator.hpp"
+#include "chess/core/Position.hpp"
+#include "chess/movegen/MoveGenerator.hpp"
 
 Position generateStartPosition() {
     Position position;

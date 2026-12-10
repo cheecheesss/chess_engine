@@ -1,4 +1,4 @@
-#include "movegen/MoveGenerator.hpp"
+#include "chess/movegen/MoveGenerator.hpp"
 
 bool MoveGenerator::applyLegalMove(
     Position& position,

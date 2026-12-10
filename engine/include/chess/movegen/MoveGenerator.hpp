@@ -1,7 +1,7 @@
 #pragma once
 
-#include "Position.hpp"
-#include "Move.hpp"
+#include "chess/core/Position.hpp"
+#include "chess/core/Move.hpp"
 
 class MoveGenerator {
 private:

@@ -1,5 +1,4 @@
-
-#include "Search.hpp"
+#include "chess/search/Search.hpp" 
 
 /// @brief записывает лучший ход в переменную
 /// @return false if side dont have moves, else true 

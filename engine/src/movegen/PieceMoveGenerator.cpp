@@ -1,4 +1,4 @@
-#include "movegen/MoveGenerator.hpp"
+#include "chess/movegen/MoveGenerator.hpp"
 
 bool MoveGenerator::isInsideBoard(int x, int y) const {
     return (x >= 0 && x < 8 && y >= 0 && y < 8);

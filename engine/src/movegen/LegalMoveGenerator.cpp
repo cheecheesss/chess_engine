@@ -1,4 +1,4 @@
-#include "movegen/MoveGenerator.hpp"
+#include "chess/movegen/MoveGenerator.hpp"
 
 /// @brief генерирует легальные ходы для стороны
 MoveList MoveGenerator::legalMovesGen(

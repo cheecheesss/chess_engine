@@ -1,4 +1,5 @@
-#include "Evaluator.hpp" // оценка качества 
+#include "chess/search/Evaluator.hpp" 
+ 
 
 int Evaluator::getPieceValue(PieceType type) const {
     switch (type)

@@ -1,4 +1,4 @@
-#include "movegen/MoveGenerator.hpp"
+#include "chess/movegen/MoveGenerator.hpp"
 
 /// @brief Генерирует псевдо-законные ходы для фигуры на указанной позиции
 /// @param position 

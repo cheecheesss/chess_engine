@@ -5,7 +5,7 @@
 #include <cstddef>
 #include <cstdint>
 #include <stdexcept>
-#include "Types.hpp"
+#include "chess/core/Types.hpp"
 
 
 /// @brief движение от клетки в клетку. 
